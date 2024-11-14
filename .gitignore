@@ -1,0 +1,77 @@
+# ===============================================
+# General & OS-specific
+# ===============================================
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+
+# ===============================================
+# Python / FastAPI Backend & OCR Processor
+# ===============================================
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+venv/
+pip-log.txt
+
+# Environment variables 
+.env
+
+# ===============================================
+# Node.js / Next.js Frontend
+# ===============================================
+node_modules/
+.next/
+npm-debug.log*
+yarn-error.log*
+yarn.lock
+
+# Local environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===============================================
+# Terraform / Infrastructure
+# ===============================================
+# Local .terraform directories
+.terraform/
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+
+*.tfvars
+
+*.tfplan
+
+# Zip file created for Lambda
+infrastructure/trigger_ocr.zip
+
+# ===============================================
+# Tesseract Fine-Tuning Artifacts
+# ===============================================
+# Exclude the large language data repo if cloned here
+fine_tuning_tesseract/langdata_lstm/
+
+# Exclude the downloaded base model
+fine_tuning_tesseract/start_model/
+
+# Exclude all generated training output
+fine_tuning_tesseract/output/
+
+# ===============================================
+# IDE & Editor specific
+# ===============================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
